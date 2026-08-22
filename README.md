@@ -1,7 +1,7 @@
 
   # School Catering Data App
 
-  This is a code bundle for School Catering Data App. The original project is available at https://www.figma.com/design/Cxo2ukOjU1sU1foZ23ISOm/School-Catering-Data-App.
+  This is a code bundle for School Catering Data App. The original project is available at https://squad-silk-28035377.figma.site/.
 
 Sistem Pendataan Katering Sekolah
 Ini adalah proyek front-end untuk sistem manajemen katering yang dirancang untuk sekolah. Sistem ini bertujuan untuk mengelola data siswa, menu makanan/minuman yang ditawarkan, dan mendata pesanan harian.
